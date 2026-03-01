@@ -1,0 +1,482 @@
+{
+  "cards": [
+    {
+      "id": "basic_lingshi",
+      "name": "基础灵石",
+      "faction": "neutral",
+      "cost": 0,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingShi",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "basic_attack",
+      "name": "基础攻击",
+      "faction": "neutral",
+      "cost": 0,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "ling_shi_fragment",
+      "name": "灵石碎片",
+      "faction": "neutral",
+      "cost": 2,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingShi",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "yujian_shu",
+      "name": "御剑术",
+      "faction": "jianxiu",
+      "cost": 3,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 4
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "jianxiuBonusLingLi",
+          "value": 2,
+          "threshold": 2
+        },
+        {
+          "trigger": "onAlly",
+          "scriptKey": "gainLingLi",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "jianqi_zongheng",
+      "name": "剑气纵横",
+      "faction": "jianxiu",
+      "cost": 4,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 5
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "jianxiuCount2BonusLingLi",
+          "value": 2
+        },
+        {
+          "trigger": "onAlly",
+          "scriptKey": "gainLingLi",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "zhanling_jue",
+      "name": "斩灵诀",
+      "faction": "jianxiu",
+      "cost": 2,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 3
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLiIfLingLiGe6",
+          "value": 2,
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "feijian_zhen",
+      "name": "飞剑阵",
+      "faction": "jianxiu",
+      "cost": 5,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 6
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "setJianxiuLingLiBonus",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "benming_feijian",
+      "name": "本命飞剑",
+      "faction": "jianxiu",
+      "cost": 6,
+      "type": "base",
+      "effects": [
+        {
+          "trigger": "passive",
+          "scriptKey": "gainShield",
+          "value": 5
+        },
+        {
+          "trigger": "onTurnStart",
+          "scriptKey": "gainLingLi",
+          "value": 2
+        }
+      ],
+      "baseKind": "outpost"
+    },
+    {
+      "id": "juling_dan",
+      "name": "聚灵丹",
+      "faction": "danxiu",
+      "cost": 2,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingShi",
+          "value": 3
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "heal",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "lianqi_jue",
+      "name": "炼气诀",
+      "faction": "danxiu",
+      "cost": 3,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingShi",
+          "value": 2
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "draw",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "lingmai_dongfu",
+      "name": "灵脉洞府",
+      "faction": "danxiu",
+      "cost": 4,
+      "type": "base",
+      "effects": [
+        {
+          "trigger": "passive",
+          "scriptKey": "gainShield",
+          "value": 4
+        },
+        {
+          "trigger": "onTurnStart",
+          "scriptKey": "gainLingShi",
+          "value": 2
+        }
+      ],
+      "baseKind": "base"
+    },
+    {
+      "id": "huichun_shu",
+      "name": "回春术",
+      "faction": "danxiu",
+      "cost": 4,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "heal",
+          "value": 3
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "healIfGainedLingShiGe4",
+          "value": 2,
+          "threshold": 4
+        }
+      ]
+    },
+    {
+      "id": "jiedan_tupo",
+      "name": "结丹突破",
+      "faction": "danxiu",
+      "cost": 6,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingShi",
+          "value": 4
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "heal",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "xinmo_qinshi",
+      "name": "心魔侵蚀",
+      "faction": "moxiu",
+      "cost": 4,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 3
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "discardOpponent",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "shihun_jue",
+      "name": "噬魂诀",
+      "faction": "moxiu",
+      "cost": 3,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 2
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingShiPerOpponentDiscard",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "xueji_dafa",
+      "name": "血祭大法",
+      "faction": "moxiu",
+      "cost": 5,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 5
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "damageSelf",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "wanhun_fan",
+      "name": "万魂幡",
+      "faction": "moxiu",
+      "cost": 6,
+      "type": "base",
+      "effects": [
+        {
+          "trigger": "passive",
+          "scriptKey": "gainShield",
+          "value": 5
+        },
+        {
+          "trigger": "passive",
+          "scriptKey": "shopCostPenaltyFirstBuy",
+          "value": 1
+        }
+      ],
+      "baseKind": "outpost"
+    },
+    {
+      "id": "xinshen_cuoluan",
+      "name": "心神错乱",
+      "faction": "moxiu",
+      "cost": 2,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "discardOpponent1CheckCost4GainLingLi2",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "jingang_huti",
+      "name": "金刚护体",
+      "faction": "tixiu",
+      "cost": 3,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainShield",
+          "value": 4
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "heal",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "tiegu_gong",
+      "name": "铁骨功",
+      "faction": "tixiu",
+      "cost": 2,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainShield",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "zhenyue_jinshen",
+      "name": "镇岳金身",
+      "faction": "tixiu",
+      "cost": 6,
+      "type": "base",
+      "effects": [
+        {
+          "trigger": "passive",
+          "scriptKey": "gainShield",
+          "value": 8
+        },
+        {
+          "trigger": "passive",
+          "scriptKey": "reflectDamage",
+          "value": 2
+        }
+      ],
+      "baseKind": "outpost"
+    },
+    {
+      "id": "fanzhen_jin",
+      "name": "反震劲",
+      "faction": "tixiu",
+      "cost": 4,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLi",
+          "value": 2
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainLingLiIfGainedShieldGt0",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "xuanwu_shouzhen",
+      "name": "玄武守阵",
+      "faction": "tixiu",
+      "cost": 5,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "gainShield",
+          "value": 6
+        },
+        {
+          "trigger": "onPlay",
+          "scriptKey": "draw",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "qipai_shu",
+      "name": "弃牌术",
+      "faction": "neutral",
+      "cost": 1,
+      "type": "skill",
+      "effects": [
+        {
+          "trigger": "onPlay",
+          "scriptKey": "scrapOneFromHand",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "starterDeck": [
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_lingshi",
+    "basic_attack",
+    "basic_attack"
+  ],
+  "marketPool": [
+    "yujian_shu",
+    "jianqi_zongheng",
+    "zhanling_jue",
+    "feijian_zhen",
+    "benming_feijian",
+    "juling_dan",
+    "lianqi_jue",
+    "lingmai_dongfu",
+    "huichun_shu",
+    "jiedan_tupo",
+    "xinmo_qinshi",
+    "shihun_jue",
+    "xueji_dafa",
+    "wanhun_fan",
+    "xinshen_cuoluan",
+    "jingang_huti",
+    "tiegu_gong",
+    "zhenyue_jinshen",
+    "fanzhen_jin",
+    "xuanwu_shouzhen",
+    "qipai_shu"
+  ]
+}
